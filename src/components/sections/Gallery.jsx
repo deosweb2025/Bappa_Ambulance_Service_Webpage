@@ -22,9 +22,24 @@ export default function Gallery() {
   return (
     <section
       id="gallery"
-      className="py-24 sm:py-28 bg-gradient-to-b from-slate-50 via-indigo-50/35 to-rose-50/35 relative"
+      className="py-24 sm:py-28 relative overflow-hidden bg-gradient-to-br from-[#fff1f2] via-[#f8fafc] to-[#eff6ff]"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Premium Ambient Background Glows */}
+      <div className="absolute inset-0 pointer-events-none overflow-hidden">
+        <div
+          className="about-bg-orb absolute -top-24 right-1/4 w-[28rem] h-[28rem] rounded-full blur-[110px]"
+          style={{ background: 'radial-gradient(circle, rgba(225,29,72,0.16), transparent 70%)' }}
+        />
+        <div
+          className="about-bg-orb absolute -bottom-24 left-1/4 w-[30rem] h-[30rem] rounded-full blur-[120px]"
+          style={{
+            background: 'radial-gradient(circle, rgba(37,99,235,0.15), transparent 70%)',
+            animationDelay: '4s',
+          }}
+        />
+      </div>
+
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14">
           <span className="text-xs font-bold uppercase tracking-[0.22em] text-rose-600">
             Gallery
